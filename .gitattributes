@@ -1,0 +1,8 @@
+* text=auto
+*.swift text
+*.md text
+*.plist text
+*.json text
+*.yaml text
+*.yml text
+*.sh text eol=lf
